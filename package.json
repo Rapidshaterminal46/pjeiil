@@ -1,0 +1,12 @@
+{
+  "name": "species",
+  "private": true,
+  "packageManager": "pnpm@9.15.5",
+  "scripts": {
+    "dev": "corepack pnpm --dir apps/web dev",
+    "lint": "corepack pnpm --dir apps/web lint",
+    "typecheck": "corepack pnpm --dir apps/web typecheck",
+    "build": "corepack pnpm --dir apps/web build",
+    "test:e2e": "corepack pnpm --dir apps/web test:e2e"
+  }
+}

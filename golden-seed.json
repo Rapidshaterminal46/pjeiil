@@ -1,0 +1,23 @@
+﻿{
+    "seed":  2,
+    "experimentId":  "511999bf-0120-48eb-a557-8fe3a0057cf9",
+    "runId":  "d4c1a860-ff1c-4235-826d-010cd160839d",
+    "strategyId":  "d8b03b59-079e-4f54-b80d-3783cafdeae9",
+    "populationGeneratedFromSeed":  true,
+    "strategyFamilies":  [
+                             "MOMENTUM",
+                             "BREAKOUT",
+                             "VOLATILITY",
+                             "MEAN_REVERSION"
+                         ],
+    "optionStructures":  [
+                             "BULL_CALL_SPREAD",
+                             "BEAR_PUT_SPREAD"
+                         ],
+    "symbol":  "SPY",
+    "populationSize":  64,
+    "generationCount":  30,
+    "historicalStart":  "2020-01-01T00:00:00.000Z",
+    "historicalEnd":  "2026-07-01T00:00:00.000Z",
+    "foundAt":  "2026-08-31T17:41:30.3561131+04:00"
+}

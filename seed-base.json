@@ -1,0 +1,3937 @@
+{
+  "name": "My Experience #4",
+  "symbol": "SPY",
+  "populationSize": 64,
+  "generationCount": 30,
+  "seed": 4252,
+  "initialCapital": 100000,
+  "transactionCostBps": 5,
+  "slippageBps": 2,
+  "timeframe": "1Day",
+  "historicalStart": "2020-01-01T00:00:00.000Z",
+  "historicalEnd": "2026-07-01T00:00:00.000Z",
+  "initialPopulation": [
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 34,
+          "min": 32,
+          "max": 52
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 12,
+          "slowPeriod": 42
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 63,
+          "minimumReturnPct": 1.42
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 100
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 19,
+          "minimumMultiplier": 0.98
+        },
+        "volatility": {
+          "atrPeriod": 25
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 27,
+        "maxDte": 110,
+        "targetDelta": 0.53,
+        "maxBidAskSpreadPct": 4.66
+      },
+      "risk": {
+        "maxCapitalPct": 2.06,
+        "maxLossPct": 1.59,
+        "stopLossPct": 15.75,
+        "takeProfitPct": 66.08,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 13,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 20,
+          "min": 25,
+          "max": 74
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 13,
+          "slowPeriod": 74
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 13,
+          "minimumReturnPct": 0.33
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 34
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 49,
+          "minimumMultiplier": 1.07
+        },
+        "volatility": {
+          "atrPeriod": 16
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 42,
+        "maxDte": 124,
+        "targetDelta": 0.21,
+        "maxBidAskSpreadPct": 3.7
+      },
+      "risk": {
+        "maxCapitalPct": 2.56,
+        "maxLossPct": 2.5,
+        "stopLossPct": 38.84,
+        "takeProfitPct": 60.78,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 24,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 21,
+          "min": 43,
+          "max": 62
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 40,
+          "slowPeriod": 68
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 72,
+          "minimumReturnPct": 1.73
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 73
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 24,
+          "minimumMultiplier": 1.36
+        },
+        "volatility": {
+          "atrPeriod": 37
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 47,
+        "maxDte": 113,
+        "targetDelta": 0.78,
+        "maxBidAskSpreadPct": 0.92
+      },
+      "risk": {
+        "maxCapitalPct": 4.21,
+        "maxLossPct": 4.55,
+        "stopLossPct": 26.47,
+        "takeProfitPct": 17.93,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 53,
+        "exitDte": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 29,
+          "min": 54,
+          "max": 72
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 20,
+          "slowPeriod": 106
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 65,
+          "minimumReturnPct": 1.65
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 27
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 41,
+          "minimumMultiplier": 0.78
+        },
+        "volatility": {
+          "atrPeriod": 21
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 27,
+        "maxDte": 86,
+        "targetDelta": 0.49,
+        "maxBidAskSpreadPct": 1.64
+      },
+      "risk": {
+        "maxCapitalPct": 4.41,
+        "maxLossPct": 3.78,
+        "stopLossPct": 8.78,
+        "takeProfitPct": 92.56,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 60,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 18,
+          "min": 40,
+          "max": 50
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 16,
+          "slowPeriod": 68
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 35,
+          "minimumReturnPct": 1.91
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 51
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 68,
+          "minimumMultiplier": 1.38
+        },
+        "volatility": {
+          "atrPeriod": 22
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 17,
+        "maxDte": 119,
+        "targetDelta": 0.3,
+        "maxBidAskSpreadPct": 4.74
+      },
+      "risk": {
+        "maxCapitalPct": 2.94,
+        "maxLossPct": 4.36,
+        "stopLossPct": 11.6,
+        "takeProfitPct": 97.52,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 10,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 34,
+          "min": 38,
+          "max": 55
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 29,
+          "slowPeriod": 117
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 98,
+          "minimumReturnPct": 0.68
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 87
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 31,
+          "minimumMultiplier": 0.97
+        },
+        "volatility": {
+          "atrPeriod": 39
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 46,
+        "maxDte": 71,
+        "targetDelta": 0.33,
+        "maxBidAskSpreadPct": 3.66
+      },
+      "risk": {
+        "maxCapitalPct": 2.04,
+        "maxLossPct": 3.61,
+        "stopLossPct": 8.34,
+        "takeProfitPct": 67.72,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 8,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 32,
+          "min": 43,
+          "max": 66
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 38,
+          "slowPeriod": 76
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 52,
+          "minimumReturnPct": 1.86
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 70
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 30,
+          "minimumMultiplier": 0.97
+        },
+        "volatility": {
+          "atrPeriod": 14,
+          "minimumAtrPct": 0.69
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 15,
+        "maxDte": 37,
+        "targetDelta": 0.64,
+        "maxBidAskSpreadPct": 1
+      },
+      "risk": {
+        "maxCapitalPct": 3.42,
+        "maxLossPct": 3.54,
+        "stopLossPct": 18.53,
+        "takeProfitPct": 83.3,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 52,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 10,
+          "min": 52,
+          "max": 75
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 10,
+          "slowPeriod": 28
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 41,
+          "minimumReturnPct": 1.8
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 15
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 41,
+          "minimumMultiplier": 0.87
+        },
+        "volatility": {
+          "atrPeriod": 31
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 51,
+        "maxDte": 105,
+        "targetDelta": 0.25,
+        "maxBidAskSpreadPct": 0.57
+      },
+      "risk": {
+        "maxCapitalPct": 3.82,
+        "maxLossPct": 4.22,
+        "stopLossPct": 39.17,
+        "takeProfitPct": 70.83,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 38,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 16,
+          "min": 41,
+          "max": 76
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 11,
+          "slowPeriod": 60
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 66,
+          "minimumReturnPct": 1.84
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 92
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 25,
+          "minimumMultiplier": 1.3
+        },
+        "volatility": {
+          "atrPeriod": 24,
+          "minimumAtrPct": 1.39
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 56,
+        "maxDte": 111,
+        "targetDelta": 0.76,
+        "maxBidAskSpreadPct": 4.59
+      },
+      "risk": {
+        "maxCapitalPct": 4.05,
+        "maxLossPct": 2.57,
+        "stopLossPct": 25.19,
+        "takeProfitPct": 64.45,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 34,
+        "exitDte": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 34,
+          "min": 52,
+          "max": 65
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 12,
+          "slowPeriod": 28
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 80,
+          "minimumReturnPct": 0.54
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 33
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 26,
+          "minimumMultiplier": 1.26
+        },
+        "volatility": {
+          "atrPeriod": 40
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 23,
+        "maxDte": 97,
+        "targetDelta": 0.69,
+        "maxBidAskSpreadPct": 2.55
+      },
+      "risk": {
+        "maxCapitalPct": 3.6,
+        "maxLossPct": 0.95,
+        "stopLossPct": 26.52,
+        "takeProfitPct": 16.26,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 9,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 13,
+          "min": 42,
+          "max": 66
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 28,
+          "slowPeriod": 92
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 85,
+          "minimumReturnPct": 1.31
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 6
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 22,
+          "minimumMultiplier": 1.45
+        },
+        "volatility": {
+          "atrPeriod": 29,
+          "minimumAtrPct": 0.84
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 47,
+        "maxDte": 81,
+        "targetDelta": 0.65,
+        "maxBidAskSpreadPct": 4.99
+      },
+      "risk": {
+        "maxCapitalPct": 3.89,
+        "maxLossPct": 0.98,
+        "stopLossPct": 36.35,
+        "takeProfitPct": 12.36,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 30,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 28,
+          "min": 31,
+          "max": 62
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 18,
+          "slowPeriod": 35
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 97,
+          "minimumReturnPct": 1.94
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 29
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 78,
+          "minimumMultiplier": 1.57
+        },
+        "volatility": {
+          "atrPeriod": 33
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 19,
+        "maxDte": 115,
+        "targetDelta": 0.56,
+        "maxBidAskSpreadPct": 4.27
+      },
+      "risk": {
+        "maxCapitalPct": 3.22,
+        "maxLossPct": 4.9,
+        "stopLossPct": 33.32,
+        "takeProfitPct": 26.08,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 15,
+        "exitDte": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 18,
+          "min": 39,
+          "max": 65
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 18,
+          "slowPeriod": 100
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 40,
+          "minimumReturnPct": 0.16
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 63
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 70,
+          "minimumMultiplier": 1.15
+        },
+        "volatility": {
+          "atrPeriod": 7
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 40,
+        "maxDte": 96,
+        "targetDelta": 0.49,
+        "maxBidAskSpreadPct": 0.65
+      },
+      "risk": {
+        "maxCapitalPct": 3.34,
+        "maxLossPct": 2.63,
+        "stopLossPct": 6.4,
+        "takeProfitPct": 78.6,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 5,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 26,
+          "min": 52,
+          "max": 77
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 26,
+          "slowPeriod": 72
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 6,
+          "minimumReturnPct": 1.05
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 85
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 67,
+          "minimumMultiplier": 1.02
+        },
+        "volatility": {
+          "atrPeriod": 5
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 37,
+        "maxDte": 118,
+        "targetDelta": 0.59,
+        "maxBidAskSpreadPct": 1.08
+      },
+      "risk": {
+        "maxCapitalPct": 2.69,
+        "maxLossPct": 4.47,
+        "stopLossPct": 33.47,
+        "takeProfitPct": 91.14,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 56,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 10,
+          "min": 52,
+          "max": 75
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 31,
+          "slowPeriod": 75
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 73,
+          "minimumReturnPct": 0.16
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 49
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 38,
+          "minimumMultiplier": 1.51
+        },
+        "volatility": {
+          "atrPeriod": 24
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 25,
+        "maxDte": 142,
+        "targetDelta": 0.71,
+        "maxBidAskSpreadPct": 2.18
+      },
+      "risk": {
+        "maxCapitalPct": 4.38,
+        "maxLossPct": 2.98,
+        "stopLossPct": 39.37,
+        "takeProfitPct": 60.39,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 45,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 22,
+          "min": 39,
+          "max": 70
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 14,
+          "slowPeriod": 72
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 13,
+          "minimumReturnPct": 1.74
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 42
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 34,
+          "minimumMultiplier": 0.72
+        },
+        "volatility": {
+          "atrPeriod": 24
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 7,
+        "maxDte": 21,
+        "targetDelta": 0.68,
+        "maxBidAskSpreadPct": 3.83
+      },
+      "risk": {
+        "maxCapitalPct": 4.33,
+        "maxLossPct": 3.28,
+        "stopLossPct": 28.79,
+        "takeProfitPct": 89.89,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 35,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 22,
+          "min": 51,
+          "max": 80
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 10,
+          "slowPeriod": 34
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 84,
+          "minimumReturnPct": 0.99
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 17
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 72,
+          "minimumMultiplier": 1.15
+        },
+        "volatility": {
+          "atrPeriod": 30
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 41,
+        "maxDte": 153,
+        "targetDelta": 0.76,
+        "maxBidAskSpreadPct": 0.81
+      },
+      "risk": {
+        "maxCapitalPct": 4.51,
+        "maxLossPct": 1.98,
+        "stopLossPct": 8.29,
+        "takeProfitPct": 69.35,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 8,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 30,
+          "min": 51,
+          "max": 80
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 28,
+          "slowPeriod": 102
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 23,
+          "minimumReturnPct": 0.82
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 9
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 43,
+          "minimumMultiplier": 0.73
+        },
+        "volatility": {
+          "atrPeriod": 19
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 17,
+        "maxDte": 65,
+        "targetDelta": 0.32,
+        "maxBidAskSpreadPct": 1.97
+      },
+      "risk": {
+        "maxCapitalPct": 1.49,
+        "maxLossPct": 3.96,
+        "stopLossPct": 27.4,
+        "takeProfitPct": 74.24,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 55,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 30,
+          "min": 54,
+          "max": 84
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 15,
+          "slowPeriod": 108
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 25,
+          "minimumReturnPct": 1.89
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 25
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 78,
+          "minimumMultiplier": 0.94
+        },
+        "volatility": {
+          "atrPeriod": 11
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 9,
+        "maxDte": 99,
+        "targetDelta": 0.36,
+        "maxBidAskSpreadPct": 1.47
+      },
+      "risk": {
+        "maxCapitalPct": 1.86,
+        "maxLossPct": 2.32,
+        "stopLossPct": 37.76,
+        "takeProfitPct": 10.19,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 43,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 14,
+          "min": 29,
+          "max": 63
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 39,
+          "slowPeriod": 125
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 5,
+          "minimumReturnPct": 1.15
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 69
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 76,
+          "minimumMultiplier": 1.28
+        },
+        "volatility": {
+          "atrPeriod": 8
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 43,
+        "maxDte": 128,
+        "targetDelta": 0.66,
+        "maxBidAskSpreadPct": 1.86
+      },
+      "risk": {
+        "maxCapitalPct": 3.27,
+        "maxLossPct": 1.35,
+        "stopLossPct": 16.52,
+        "takeProfitPct": 17.16,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 43,
+        "exitDte": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 29,
+          "min": 47,
+          "max": 68
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 27,
+          "slowPeriod": 43
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 85,
+          "minimumReturnPct": 0.62
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 61
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 56,
+          "minimumMultiplier": 1.31
+        },
+        "volatility": {
+          "atrPeriod": 15
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 13,
+        "maxDte": 49,
+        "targetDelta": 0.22,
+        "maxBidAskSpreadPct": 2.16
+      },
+      "risk": {
+        "maxCapitalPct": 1.99,
+        "maxLossPct": 3.39,
+        "stopLossPct": 27.21,
+        "takeProfitPct": 53.93,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 31,
+        "exitDte": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 37,
+          "min": 37,
+          "max": 75
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 28,
+          "slowPeriod": 106
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 15,
+          "minimumReturnPct": 1.82
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 41
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 8,
+          "minimumMultiplier": 0.91
+        },
+        "volatility": {
+          "atrPeriod": 12
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 29,
+        "maxDte": 145,
+        "targetDelta": 0.79,
+        "maxBidAskSpreadPct": 1.97
+      },
+      "risk": {
+        "maxCapitalPct": 4.55,
+        "maxLossPct": 3.07,
+        "stopLossPct": 14.21,
+        "takeProfitPct": 70.63,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 15,
+        "exitDte": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 38,
+          "min": 50,
+          "max": 63
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 33,
+          "slowPeriod": 54
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 9,
+          "minimumReturnPct": 0.86
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 24
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 42,
+          "minimumMultiplier": 0.96
+        },
+        "volatility": {
+          "atrPeriod": 36,
+          "minimumAtrPct": 0.78
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 57,
+        "maxDte": 103,
+        "targetDelta": 0.41,
+        "maxBidAskSpreadPct": 1.07
+      },
+      "risk": {
+        "maxCapitalPct": 3.5,
+        "maxLossPct": 4.69,
+        "stopLossPct": 18.53,
+        "takeProfitPct": 55.5,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 21,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 26,
+          "min": 48,
+          "max": 64
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 20,
+          "slowPeriod": 72
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 79,
+          "minimumReturnPct": 0.8
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 89
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 62,
+          "minimumMultiplier": 0.92
+        },
+        "volatility": {
+          "atrPeriod": 9,
+          "minimumAtrPct": 0.84
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 26,
+        "maxDte": 39,
+        "targetDelta": 0.32,
+        "maxBidAskSpreadPct": 4.07
+      },
+      "risk": {
+        "maxCapitalPct": 1.06,
+        "maxLossPct": 1.64,
+        "stopLossPct": 23.52,
+        "takeProfitPct": 88.64,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 49,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 18,
+          "min": 28,
+          "max": 64
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 12,
+          "slowPeriod": 34
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 61,
+          "minimumReturnPct": 1.84
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 47
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 42,
+          "minimumMultiplier": 1.55
+        },
+        "volatility": {
+          "atrPeriod": 22
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 12,
+        "maxDte": 77,
+        "targetDelta": 0.65,
+        "maxBidAskSpreadPct": 0.67
+      },
+      "risk": {
+        "maxCapitalPct": 2.18,
+        "maxLossPct": 3.53,
+        "stopLossPct": 13.36,
+        "takeProfitPct": 62.69,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 23,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 33,
+          "min": 39,
+          "max": 53
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 25,
+          "slowPeriod": 93
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 28,
+          "minimumReturnPct": 0.37
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 81
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 57,
+          "minimumMultiplier": 1.03
+        },
+        "volatility": {
+          "atrPeriod": 12
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 35,
+        "maxDte": 124,
+        "targetDelta": 0.65,
+        "maxBidAskSpreadPct": 1.73
+      },
+      "risk": {
+        "maxCapitalPct": 3.97,
+        "maxLossPct": 1.28,
+        "stopLossPct": 23.68,
+        "takeProfitPct": 55.52,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 56,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 14,
+          "min": 37,
+          "max": 69
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 23,
+          "slowPeriod": 104
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 69,
+          "minimumReturnPct": 0.18
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 75
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 77,
+          "minimumMultiplier": 0.75
+        },
+        "volatility": {
+          "atrPeriod": 35
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 7,
+        "maxDte": 58,
+        "targetDelta": 0.66,
+        "maxBidAskSpreadPct": 3.87
+      },
+      "risk": {
+        "maxCapitalPct": 3.35,
+        "maxLossPct": 1.69,
+        "stopLossPct": 37.81,
+        "takeProfitPct": 53.87,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 43,
+        "exitDte": 3
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 29,
+          "min": 55,
+          "max": 84
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 33,
+          "slowPeriod": 69
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 75,
+          "minimumReturnPct": 1.43
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 37
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 38,
+          "minimumMultiplier": 1.18
+        },
+        "volatility": {
+          "atrPeriod": 5
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 30,
+        "maxDte": 90,
+        "targetDelta": 0.58,
+        "maxBidAskSpreadPct": 4.54
+      },
+      "risk": {
+        "maxCapitalPct": 3.12,
+        "maxLossPct": 3.82,
+        "stopLossPct": 13.98,
+        "takeProfitPct": 12.11,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 12,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 34,
+          "min": 45,
+          "max": 63
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 28,
+          "slowPeriod": 102
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 91,
+          "minimumReturnPct": 1.43
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 17
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 29,
+          "minimumMultiplier": 1.16
+        },
+        "volatility": {
+          "atrPeriod": 22
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 7,
+        "maxDte": 87,
+        "targetDelta": 0.51,
+        "maxBidAskSpreadPct": 4.63
+      },
+      "risk": {
+        "maxCapitalPct": 2.74,
+        "maxLossPct": 4.02,
+        "stopLossPct": 13.14,
+        "takeProfitPct": 74.43,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 57,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 34,
+          "min": 49,
+          "max": 65
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 34,
+          "slowPeriod": 98
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 23,
+          "minimumReturnPct": 1.23
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 9
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 18,
+          "minimumMultiplier": 1.3
+        },
+        "volatility": {
+          "atrPeriod": 25,
+          "minimumAtrPct": 1.71
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 48,
+        "maxDte": 96,
+        "targetDelta": 0.45,
+        "maxBidAskSpreadPct": 2.24
+      },
+      "risk": {
+        "maxCapitalPct": 4.61,
+        "maxLossPct": 4.77,
+        "stopLossPct": 16.25,
+        "takeProfitPct": 54.39,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 22,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 24,
+          "min": 48,
+          "max": 76
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 10,
+          "slowPeriod": 46
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 8,
+          "minimumReturnPct": 1.96
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 82
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 79,
+          "minimumMultiplier": 1.49
+        },
+        "volatility": {
+          "atrPeriod": 38
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 54,
+        "maxDte": 125,
+        "targetDelta": 0.38,
+        "maxBidAskSpreadPct": 3.09
+      },
+      "risk": {
+        "maxCapitalPct": 1.34,
+        "maxLossPct": 0.57,
+        "stopLossPct": 36.15,
+        "takeProfitPct": 78.59,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 52,
+        "exitDte": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 31,
+          "min": 48,
+          "max": 81
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 30,
+          "slowPeriod": 121
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 78,
+          "minimumReturnPct": 1.49
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 82
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 71,
+          "minimumMultiplier": 1.34
+        },
+        "volatility": {
+          "atrPeriod": 9,
+          "minimumAtrPct": 1.56
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 43,
+        "maxDte": 84,
+        "targetDelta": 0.41,
+        "maxBidAskSpreadPct": 0.74
+      },
+      "risk": {
+        "maxCapitalPct": 2.7,
+        "maxLossPct": 3.12,
+        "stopLossPct": 19.99,
+        "takeProfitPct": 84.01,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 16,
+        "exitDte": 3
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 31,
+          "min": 39,
+          "max": 65
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 11,
+          "slowPeriod": 92
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 56,
+          "minimumReturnPct": 1.27
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 83
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 7,
+          "minimumMultiplier": 0.82
+        },
+        "volatility": {
+          "atrPeriod": 13,
+          "minimumAtrPct": 0.79
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 47,
+        "maxDte": 99,
+        "targetDelta": 0.29,
+        "maxBidAskSpreadPct": 4.57
+      },
+      "risk": {
+        "maxCapitalPct": 1.23,
+        "maxLossPct": 4.34,
+        "stopLossPct": 25.26,
+        "takeProfitPct": 67.58,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 33,
+        "exitDte": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 40,
+          "min": 45,
+          "max": 69
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 7,
+          "slowPeriod": 106
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 70,
+          "minimumReturnPct": 0.82
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 98
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 42,
+          "minimumMultiplier": 1.42
+        },
+        "volatility": {
+          "atrPeriod": 7
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 27,
+        "maxDte": 85,
+        "targetDelta": 0.47,
+        "maxBidAskSpreadPct": 4.01
+      },
+      "risk": {
+        "maxCapitalPct": 2.91,
+        "maxLossPct": 1.67,
+        "stopLossPct": 8.84,
+        "takeProfitPct": 40.72,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 19,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 9,
+          "min": 50,
+          "max": 70
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 10,
+          "slowPeriod": 42
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 23,
+          "minimumReturnPct": 0.85
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 80
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 19,
+          "minimumMultiplier": 0.88
+        },
+        "volatility": {
+          "atrPeriod": 13
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 20,
+        "maxDte": 106,
+        "targetDelta": 0.76,
+        "maxBidAskSpreadPct": 2.59
+      },
+      "risk": {
+        "maxCapitalPct": 4.32,
+        "maxLossPct": 1.39,
+        "stopLossPct": 8.63,
+        "takeProfitPct": 67.43,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 58,
+        "exitDte": 3
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 13,
+          "min": 43,
+          "max": 68
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 6,
+          "slowPeriod": 37
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 11,
+          "minimumReturnPct": 1.69
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 48
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 61,
+          "minimumMultiplier": 1.13
+        },
+        "volatility": {
+          "atrPeriod": 26,
+          "minimumAtrPct": 0.55
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 26,
+        "maxDte": 82,
+        "targetDelta": 0.49,
+        "maxBidAskSpreadPct": 4.74
+      },
+      "risk": {
+        "maxCapitalPct": 4.6,
+        "maxLossPct": 4.06,
+        "stopLossPct": 32.96,
+        "takeProfitPct": 48.95,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 27,
+        "exitDte": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 40,
+          "min": 32,
+          "max": 55
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 10,
+          "slowPeriod": 30
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 91,
+          "minimumReturnPct": 0.59
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 13
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 55,
+          "minimumMultiplier": 1.59
+        },
+        "volatility": {
+          "atrPeriod": 32
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 8,
+        "maxDte": 72,
+        "targetDelta": 0.78,
+        "maxBidAskSpreadPct": 4.15
+      },
+      "risk": {
+        "maxCapitalPct": 1.87,
+        "maxLossPct": 3.58,
+        "stopLossPct": 5.31,
+        "takeProfitPct": 53.63,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 14,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 33,
+          "min": 25,
+          "max": 73
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 27,
+          "slowPeriod": 123
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 9,
+          "minimumReturnPct": 1.49
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 53
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 8,
+          "minimumMultiplier": 1.54
+        },
+        "volatility": {
+          "atrPeriod": 15
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 35,
+        "maxDte": 104,
+        "targetDelta": 0.34,
+        "maxBidAskSpreadPct": 1.82
+      },
+      "risk": {
+        "maxCapitalPct": 3.87,
+        "maxLossPct": 4.6,
+        "stopLossPct": 27.15,
+        "takeProfitPct": 90.54,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 19,
+        "exitDte": 3
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 14,
+          "min": 32,
+          "max": 52
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 18,
+          "slowPeriod": 117
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 89,
+          "minimumReturnPct": 0.17
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 67
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 10,
+          "minimumMultiplier": 0.97
+        },
+        "volatility": {
+          "atrPeriod": 39,
+          "minimumAtrPct": 1.43
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 54,
+        "maxDte": 133,
+        "targetDelta": 0.65,
+        "maxBidAskSpreadPct": 3.47
+      },
+      "risk": {
+        "maxCapitalPct": 3.94,
+        "maxLossPct": 0.96,
+        "stopLossPct": 31.19,
+        "takeProfitPct": 36.28,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 18,
+        "exitDte": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 18,
+          "min": 48,
+          "max": 69
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 14,
+          "slowPeriod": 105
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 11,
+          "minimumReturnPct": 0.65
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 23
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 73,
+          "minimumMultiplier": 0.73
+        },
+        "volatility": {
+          "atrPeriod": 29
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 13,
+        "maxDte": 108,
+        "targetDelta": 0.61,
+        "maxBidAskSpreadPct": 2.9
+      },
+      "risk": {
+        "maxCapitalPct": 3.28,
+        "maxLossPct": 2.54,
+        "stopLossPct": 25.13,
+        "takeProfitPct": 34.53,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 32,
+        "exitDte": 3
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 17,
+          "min": 45,
+          "max": 78
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 25,
+          "slowPeriod": 43
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 50,
+          "minimumReturnPct": 0.99
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 37
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 69,
+          "minimumMultiplier": 1.02
+        },
+        "volatility": {
+          "atrPeriod": 37,
+          "minimumAtrPct": 1
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 53,
+        "maxDte": 80,
+        "targetDelta": 0.23,
+        "maxBidAskSpreadPct": 4.42
+      },
+      "risk": {
+        "maxCapitalPct": 3.98,
+        "maxLossPct": 2.91,
+        "stopLossPct": 28.1,
+        "takeProfitPct": 18.37,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 8,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 28,
+          "min": 32,
+          "max": 47
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 28,
+          "slowPeriod": 102
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 30,
+          "minimumReturnPct": 1.51
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 56
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 56,
+          "minimumMultiplier": 1.1
+        },
+        "volatility": {
+          "atrPeriod": 39
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 38,
+        "maxDte": 86,
+        "targetDelta": 0.41,
+        "maxBidAskSpreadPct": 2.07
+      },
+      "risk": {
+        "maxCapitalPct": 3.12,
+        "maxLossPct": 3.88,
+        "stopLossPct": 13.1,
+        "takeProfitPct": 18.83,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 16,
+        "exitDte": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 31,
+          "min": 42,
+          "max": 76
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 20,
+          "slowPeriod": 68
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 16,
+          "minimumReturnPct": 0.22
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 31
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 78,
+          "minimumMultiplier": 0.88
+        },
+        "volatility": {
+          "atrPeriod": 18,
+          "minimumAtrPct": 1.21
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 29,
+        "maxDte": 91,
+        "targetDelta": 0.47,
+        "maxBidAskSpreadPct": 4.75
+      },
+      "risk": {
+        "maxCapitalPct": 1.58,
+        "maxLossPct": 0.65,
+        "stopLossPct": 22.19,
+        "takeProfitPct": 14.42,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 33,
+        "exitDte": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 29,
+          "min": 32,
+          "max": 65
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 29,
+          "slowPeriod": 91
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 100,
+          "minimumReturnPct": 0.95
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 84
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 22,
+          "minimumMultiplier": 0.75
+        },
+        "volatility": {
+          "atrPeriod": 8
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 9,
+        "maxDte": 58,
+        "targetDelta": 0.73,
+        "maxBidAskSpreadPct": 1.7
+      },
+      "risk": {
+        "maxCapitalPct": 1.01,
+        "maxLossPct": 4.49,
+        "stopLossPct": 15.64,
+        "takeProfitPct": 57.12,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 28,
+        "exitDte": 3
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 12,
+          "min": 39,
+          "max": 58
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 14,
+          "slowPeriod": 78
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 51,
+          "minimumReturnPct": 0.69
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 41
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 68,
+          "minimumMultiplier": 1.4
+        },
+        "volatility": {
+          "atrPeriod": 5,
+          "minimumAtrPct": 0.63
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 28,
+        "maxDte": 106,
+        "targetDelta": 0.28,
+        "maxBidAskSpreadPct": 3.33
+      },
+      "risk": {
+        "maxCapitalPct": 4.61,
+        "maxLossPct": 1.42,
+        "stopLossPct": 8.94,
+        "takeProfitPct": 75.21,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 24,
+        "exitDte": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 24,
+          "min": 39,
+          "max": 73
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 10,
+          "slowPeriod": 39
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 41,
+          "minimumReturnPct": 0.21
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 57
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 78,
+          "minimumMultiplier": 1.19
+        },
+        "volatility": {
+          "atrPeriod": 12
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 22,
+        "maxDte": 131,
+        "targetDelta": 0.2,
+        "maxBidAskSpreadPct": 1.43
+      },
+      "risk": {
+        "maxCapitalPct": 2.93,
+        "maxLossPct": 2.28,
+        "stopLossPct": 37.66,
+        "takeProfitPct": 95.21,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 20,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 11,
+          "min": 52,
+          "max": 74
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 15,
+          "slowPeriod": 82
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 16,
+          "minimumReturnPct": 1.37
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 83
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 43,
+          "minimumMultiplier": 1.48
+        },
+        "volatility": {
+          "atrPeriod": 23,
+          "minimumAtrPct": 0.55
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 56,
+        "maxDte": 105,
+        "targetDelta": 0.76,
+        "maxBidAskSpreadPct": 1.1
+      },
+      "risk": {
+        "maxCapitalPct": 1.36,
+        "maxLossPct": 2.23,
+        "stopLossPct": 16.62,
+        "takeProfitPct": 41.07,
+        "maxOpenPositions": 4
+      },
+      "exit": {
+        "maxHoldingDays": 32,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 14,
+          "min": 54,
+          "max": 82
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 7,
+          "slowPeriod": 83
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 89,
+          "minimumReturnPct": 0.51
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 99
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 71,
+          "minimumMultiplier": 1.6
+        },
+        "volatility": {
+          "atrPeriod": 33,
+          "minimumAtrPct": 1.65
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 14,
+        "maxDte": 81,
+        "targetDelta": 0.75,
+        "maxBidAskSpreadPct": 1.92
+      },
+      "risk": {
+        "maxCapitalPct": 3.77,
+        "maxLossPct": 3.33,
+        "stopLossPct": 23.07,
+        "takeProfitPct": 97.86,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 19,
+        "exitDte": 3
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 37,
+          "min": 37,
+          "max": 56
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 31,
+          "slowPeriod": 63
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 86,
+          "minimumReturnPct": 1.87
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 77
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 6,
+          "minimumMultiplier": 0.98
+        },
+        "volatility": {
+          "atrPeriod": 17
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 27,
+        "maxDte": 115,
+        "targetDelta": 0.65,
+        "maxBidAskSpreadPct": 4.71
+      },
+      "risk": {
+        "maxCapitalPct": 3.18,
+        "maxLossPct": 2.04,
+        "stopLossPct": 8.99,
+        "takeProfitPct": 64.92,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 38,
+        "exitDte": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 19,
+          "min": 47,
+          "max": 79
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 27,
+          "slowPeriod": 53
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 99,
+          "minimumReturnPct": 0.29
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 87
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 68,
+          "minimumMultiplier": 1.11
+        },
+        "volatility": {
+          "atrPeriod": 37,
+          "minimumAtrPct": 1.84
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 49,
+        "maxDte": 159,
+        "targetDelta": 0.4,
+        "maxBidAskSpreadPct": 4.05
+      },
+      "risk": {
+        "maxCapitalPct": 2.95,
+        "maxLossPct": 1.24,
+        "stopLossPct": 11.94,
+        "takeProfitPct": 97.08,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 29,
+        "exitDte": 1
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 27,
+          "min": 33,
+          "max": 62
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 14,
+          "slowPeriod": 97
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 61,
+          "minimumReturnPct": 1.54
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 83
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 62,
+          "minimumMultiplier": 1.08
+        },
+        "volatility": {
+          "atrPeriod": 37
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 52,
+        "maxDte": 117,
+        "targetDelta": 0.24,
+        "maxBidAskSpreadPct": 3.22
+      },
+      "risk": {
+        "maxCapitalPct": 1.13,
+        "maxLossPct": 2.34,
+        "stopLossPct": 5.07,
+        "takeProfitPct": 40.11,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 46,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 24,
+          "min": 37,
+          "max": 71
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 13,
+          "slowPeriod": 98
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 37,
+          "minimumReturnPct": 0.92
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 93
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 58,
+          "minimumMultiplier": 0.71
+        },
+        "volatility": {
+          "atrPeriod": 21
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 45,
+        "maxDte": 153,
+        "targetDelta": 0.55,
+        "maxBidAskSpreadPct": 1.76
+      },
+      "risk": {
+        "maxCapitalPct": 2.73,
+        "maxLossPct": 2.57,
+        "stopLossPct": 12.52,
+        "takeProfitPct": 51.7,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 35,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 31,
+          "min": 33,
+          "max": 59
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 16,
+          "slowPeriod": 89
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 44,
+          "minimumReturnPct": 1.18
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 26
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 36,
+          "minimumMultiplier": 0.77
+        },
+        "volatility": {
+          "atrPeriod": 30
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 8,
+        "maxDte": 44,
+        "targetDelta": 0.39,
+        "maxBidAskSpreadPct": 2.95
+      },
+      "risk": {
+        "maxCapitalPct": 3.43,
+        "maxLossPct": 3.76,
+        "stopLossPct": 24.33,
+        "takeProfitPct": 11.8,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 45,
+        "exitDte": 3
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 27,
+          "min": 34,
+          "max": 49
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 32,
+          "slowPeriod": 88
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 66,
+          "minimumReturnPct": 0.12
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 15
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 72,
+          "minimumMultiplier": 0.94
+        },
+        "volatility": {
+          "atrPeriod": 22
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 37,
+        "maxDte": 153,
+        "targetDelta": 0.22,
+        "maxBidAskSpreadPct": 2.43
+      },
+      "risk": {
+        "maxCapitalPct": 4.86,
+        "maxLossPct": 3.01,
+        "stopLossPct": 8,
+        "takeProfitPct": 38.22,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 58,
+        "exitDte": 6
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 17,
+          "min": 52,
+          "max": 80
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 32,
+          "slowPeriod": 53
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 24,
+          "minimumReturnPct": 1.05
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 60
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 57,
+          "minimumMultiplier": 0.79
+        },
+        "volatility": {
+          "atrPeriod": 13
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 40,
+        "maxDte": 86,
+        "targetDelta": 0.4,
+        "maxBidAskSpreadPct": 2.82
+      },
+      "risk": {
+        "maxCapitalPct": 4.09,
+        "maxLossPct": 4.64,
+        "stopLossPct": 37.88,
+        "takeProfitPct": 43.93,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 38,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 32,
+          "min": 37,
+          "max": 72
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 14,
+          "slowPeriod": 75
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 40,
+          "minimumReturnPct": 1.64
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 80
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 19,
+          "minimumMultiplier": 1.41
+        },
+        "volatility": {
+          "atrPeriod": 32
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 55,
+        "maxDte": 156,
+        "targetDelta": 0.61,
+        "maxBidAskSpreadPct": 2.24
+      },
+      "risk": {
+        "maxCapitalPct": 2.59,
+        "maxLossPct": 1.48,
+        "stopLossPct": 23.26,
+        "takeProfitPct": 61.29,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 48,
+        "exitDte": 3
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 36,
+          "min": 34,
+          "max": 73
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 39,
+          "slowPeriod": 67
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 44,
+          "minimumReturnPct": 1.77
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 70
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 34,
+          "minimumMultiplier": 1.02
+        },
+        "volatility": {
+          "atrPeriod": 31
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 59,
+        "maxDte": 101,
+        "targetDelta": 0.26,
+        "maxBidAskSpreadPct": 3.51
+      },
+      "risk": {
+        "maxCapitalPct": 3.79,
+        "maxLossPct": 1.72,
+        "stopLossPct": 36.66,
+        "takeProfitPct": 33.01,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 49,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 10,
+          "min": 44,
+          "max": 63
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 34,
+          "slowPeriod": 120
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 68,
+          "minimumReturnPct": 1.66
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 71
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 42,
+          "minimumMultiplier": 1.21
+        },
+        "volatility": {
+          "atrPeriod": 11
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 7,
+        "maxDte": 65,
+        "targetDelta": 0.4,
+        "maxBidAskSpreadPct": 4.88
+      },
+      "risk": {
+        "maxCapitalPct": 2.71,
+        "maxLossPct": 2.51,
+        "stopLossPct": 12.09,
+        "takeProfitPct": 33.37,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 34,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "breakout",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 31,
+          "min": 51,
+          "max": 77
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 39,
+          "slowPeriod": 87
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 42,
+          "minimumReturnPct": 0.94
+        },
+        "breakout": {
+          "enabled": true,
+          "lookback": 38
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 78,
+          "minimumMultiplier": 1.29
+        },
+        "volatility": {
+          "atrPeriod": 22
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 38,
+        "maxDte": 151,
+        "targetDelta": 0.35,
+        "maxBidAskSpreadPct": 3.91
+      },
+      "risk": {
+        "maxCapitalPct": 2.73,
+        "maxLossPct": 2.03,
+        "stopLossPct": 37.28,
+        "takeProfitPct": 47.37,
+        "maxOpenPositions": 5
+      },
+      "exit": {
+        "maxHoldingDays": 42,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 8,
+          "min": 37,
+          "max": 62
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 23,
+          "slowPeriod": 106
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 95,
+          "minimumReturnPct": 0.94
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 59
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 71,
+          "minimumMultiplier": 1.14
+        },
+        "volatility": {
+          "atrPeriod": 12,
+          "minimumAtrPct": 0.56
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 40,
+        "maxDte": 144,
+        "targetDelta": 0.51,
+        "maxBidAskSpreadPct": 2.12
+      },
+      "risk": {
+        "maxCapitalPct": 1.73,
+        "maxLossPct": 2.29,
+        "stopLossPct": 24.48,
+        "takeProfitPct": 19.69,
+        "maxOpenPositions": 3
+      },
+      "exit": {
+        "maxHoldingDays": 16,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bullish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 5,
+          "min": 25,
+          "max": 64
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 35,
+          "slowPeriod": 64
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 74,
+          "minimumReturnPct": 0.96
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 15
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 28,
+          "minimumMultiplier": 1.44
+        },
+        "volatility": {
+          "atrPeriod": 35
+        }
+      },
+      "option": {
+        "structure": "bull_call_spread",
+        "minDte": 40,
+        "maxDte": 111,
+        "targetDelta": 0.33,
+        "maxBidAskSpreadPct": 0.53
+      },
+      "risk": {
+        "maxCapitalPct": 2.69,
+        "maxLossPct": 2.21,
+        "stopLossPct": 25.41,
+        "takeProfitPct": 92.6,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 43,
+        "exitDte": 2
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "momentum",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 25,
+          "min": 40,
+          "max": 54
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 6,
+          "slowPeriod": 30
+        },
+        "momentum": {
+          "enabled": true,
+          "lookback": 83,
+          "minimumReturnPct": 0.14
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 76
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 65,
+          "minimumMultiplier": 1.07
+        },
+        "volatility": {
+          "atrPeriod": 29
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 44,
+        "maxDte": 126,
+        "targetDelta": 0.35,
+        "maxBidAskSpreadPct": 4.16
+      },
+      "risk": {
+        "maxCapitalPct": 4.28,
+        "maxLossPct": 3.35,
+        "stopLossPct": 20.33,
+        "takeProfitPct": 10.3,
+        "maxOpenPositions": 2
+      },
+      "exit": {
+        "maxHoldingDays": 33,
+        "exitDte": 4
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "mean_reversion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": true,
+          "period": 8,
+          "min": 39,
+          "max": 63
+        },
+        "movingAverage": {
+          "enabled": false,
+          "type": "ema",
+          "fastPeriod": 31,
+          "slowPeriod": 84
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 98,
+          "minimumReturnPct": 0.29
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 76
+        },
+        "volume": {
+          "enabled": true,
+          "lookback": 66,
+          "minimumMultiplier": 0.86
+        },
+        "volatility": {
+          "atrPeriod": 37
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 35,
+        "maxDte": 108,
+        "targetDelta": 0.45,
+        "maxBidAskSpreadPct": 0.81
+      },
+      "risk": {
+        "maxCapitalPct": 4.04,
+        "maxLossPct": 4.41,
+        "stopLossPct": 18.68,
+        "takeProfitPct": 98.01,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 35,
+        "exitDte": 5
+      }
+    },
+    {
+      "schemaVersion": 1,
+      "underlying": "SPY",
+      "thesis": {
+        "family": "volatility_expansion",
+        "direction": "bearish"
+      },
+      "regime": {
+        "trend": "any",
+        "volatility": "any"
+      },
+      "entry": {
+        "rsi": {
+          "enabled": false,
+          "period": 18,
+          "min": 39,
+          "max": 55
+        },
+        "movingAverage": {
+          "enabled": true,
+          "type": "ema",
+          "fastPeriod": 39,
+          "slowPeriod": 73
+        },
+        "momentum": {
+          "enabled": false,
+          "lookback": 28,
+          "minimumReturnPct": 0.7
+        },
+        "breakout": {
+          "enabled": false,
+          "lookback": 43
+        },
+        "volume": {
+          "enabled": false,
+          "lookback": 34,
+          "minimumMultiplier": 0.91
+        },
+        "volatility": {
+          "atrPeriod": 28,
+          "minimumAtrPct": 0.62
+        }
+      },
+      "option": {
+        "structure": "bear_put_spread",
+        "minDte": 12,
+        "maxDte": 112,
+        "targetDelta": 0.7,
+        "maxBidAskSpreadPct": 1.55
+      },
+      "risk": {
+        "maxCapitalPct": 2.56,
+        "maxLossPct": 1.57,
+        "stopLossPct": 9.23,
+        "takeProfitPct": 45.27,
+        "maxOpenPositions": 1
+      },
+      "exit": {
+        "maxHoldingDays": 55,
+        "exitDte": 4
+      }
+    }
+  ]
+}
